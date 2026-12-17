@@ -1,0 +1,29 @@
+[
+  {
+    "nombre": "Cruïlles Oblidades",
+    "reto": "Joc de memòria",
+    "texto": "Sis rostres s’amaguen rere les finestres. Recordes on has vist cadascun?",
+    "regla": "Gira dues cartes a cada torn i troba les sis parelles.",
+    "x": 1220,
+    "y": 261,
+    "d": "M720 0H1536V560H895L814 493 618 475 742 260Z"
+  },
+  {
+    "nombre": "Sender Verd",
+    "reto": "Tres en ratlla",
+    "texto": "Les arrels busquen un camí. Traça el teu abans que la molsa el cobreixi.",
+    "regla": "Jugues amb la Hornet contra el Cavaller. Alinea tres màscares en horitzontal, vertical o diagonal.",
+    "x": 499,
+    "y": 157,
+    "d": "M0 0H720L742 260 618 475 505 520 491 646 456 645 440 539 289 472 0 472Z"
+  },
+  {
+    "nombre": "Niu Profund",
+    "reto": "Les cinc diferències",
+    "texto": "La seda conserva dues versions de la mateixa nit. Què ha canviat a les fosques?",
+    "regla": "Troba cinc diferències. Toca cada detall en qualsevol de les dues escenes.",
+    "x": 234,
+    "y": 825,
+    "d": "M0 472H289L440 539 456 645 491 646 505 520 618 475 814 493 895 560H1536V1024H0Z"
+  }
+]

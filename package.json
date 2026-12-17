@@ -1,0 +1,21 @@
+{
+  "name": "reino",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "bootstrap": "^5.3.9",
+    "gsap": "^3.15.1",
+    "vite": "^6.4.6",
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
+  }
+}
